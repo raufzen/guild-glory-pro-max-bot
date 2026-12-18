@@ -1,0 +1,110 @@
+{
+  "8580235296": {
+    "unique_device_id": "Google|dd7bbcca-6144-4758-af93-ac1e37e9fbbf",
+    "client_ip": "27.59.76.200",
+    "brand": "Vivo",
+    "model": "Vivo V2149",
+    "gpu_renderer": "Adreno (TM) 642L",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 13 / API-33 (TP1A.220624.014)"
+  },
+  "ed6c5dfbf402b6d6c82fb4d7795bd510": {
+    "unique_device_id": "Google|dd7bbcca-6144-4758-af93-ac1e37e9fbbf",
+    "client_ip": "27.59.76.200",
+    "brand": "Vivo",
+    "model": "Vivo V2149",
+    "gpu_renderer": "Adreno (TM) 642L",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 13 / API-33 (TP1A.220624.014)"
+  },
+  "8580235617": {
+    "unique_device_id": "Google|342d310b-38d4-4e9e-85e4-f14cc092ee12",
+    "client_ip": "27.59.76.116",
+    "brand": "Poco",
+    "model": "Poco M4 Pro 5G",
+    "gpu_renderer": "Mali-G57 MC2",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 12 / API-31 (SP1A.210812.016)"
+  },
+  "2e9831bdc9af11ec79fee01d90c58e19": {
+    "unique_device_id": "Google|342d310b-38d4-4e9e-85e4-f14cc092ee12",
+    "client_ip": "27.59.76.116",
+    "brand": "Poco",
+    "model": "Poco M4 Pro 5G",
+    "gpu_renderer": "Mali-G57 MC2",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 12 / API-31 (SP1A.210812.016)"
+  },
+  "8580235806": {
+    "unique_device_id": "Google|254187ab-dfb2-4d52-9293-3266a79e8861",
+    "client_ip": "27.59.76.200",
+    "brand": "Asus",
+    "model": "Asus ASUS_AI2501_B",
+    "gpu_renderer": "Adreno (TM) 640",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 12 / API-31 (SP1A.210812.016.C2)"
+  },
+  "0b06f767c9c318c4c5a3a5a06d71d657": {
+    "unique_device_id": "Google|254187ab-dfb2-4d52-9293-3266a79e8861",
+    "client_ip": "27.59.76.200",
+    "brand": "Asus",
+    "model": "Asus ASUS_AI2501_B",
+    "gpu_renderer": "Adreno (TM) 640",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 12 / API-31 (SP1A.210812.016.C2)"
+  },
+  "8580236084": {
+    "unique_device_id": "Google|54da1428-7150-45e7-b6f6-a7a92d4613ae",
+    "client_ip": "27.59.76.15",
+    "brand": "Asus",
+    "model": "Asus ASUS_AI2501_B",
+    "gpu_renderer": "Adreno (TM) 640",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 12 / API-31 (SP1A.210812.016.C2)"
+  },
+  "15bebb7ac3847fd7129bb41bc3dd40dd": {
+    "unique_device_id": "Google|54da1428-7150-45e7-b6f6-a7a92d4613ae",
+    "client_ip": "27.59.76.15",
+    "brand": "Asus",
+    "model": "Asus ASUS_AI2501_B",
+    "gpu_renderer": "Adreno (TM) 640",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 12 / API-31 (SP1A.210812.016.C2)"
+  },
+  "8580238470": {
+    "unique_device_id": "Google|e69e8c15-9392-473a-881c-462d28003082",
+    "client_ip": "27.59.76.200",
+    "brand": "Poco",
+    "model": "Poco M4 Pro 5G",
+    "gpu_renderer": "Mali-G57 MC2",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 12 / API-31 (SP1A.210812.016)"
+  },
+  "255efc5e3bbc71f08f5fc203679ac883": {
+    "unique_device_id": "Google|e69e8c15-9392-473a-881c-462d28003082",
+    "client_ip": "27.59.76.200",
+    "brand": "Poco",
+    "model": "Poco M4 Pro 5G",
+    "gpu_renderer": "Mali-G57 MC2",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 12 / API-31 (SP1A.210812.016)"
+  },
+  "8580238630": {
+    "unique_device_id": "Google|2263e8a6-87e5-470f-b37e-e4113f7f8f3d",
+    "client_ip": "27.59.76.200",
+    "brand": "OnePlus",
+    "model": "OnePlus CPH2411",
+    "gpu_renderer": "Adreno (TM) 730",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 13 / API-33 (TP1A.220624.014)"
+  },
+  "9a3ea6e26707b553de06be95ba48e511": {
+    "unique_device_id": "Google|2263e8a6-87e5-470f-b37e-e4113f7f8f3d",
+    "client_ip": "27.59.76.200",
+    "brand": "OnePlus",
+    "model": "OnePlus CPH2411",
+    "gpu_renderer": "Adreno (TM) 730",
+    "gpu_version": "OpenGL ES 3.2",
+    "system_software": "Android OS 13 / API-33 (TP1A.220624.014)"
+  }
+}
